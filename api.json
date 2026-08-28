@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-08-28",
+    "repository": "https://github.com/wyrdness/el-sombrer-n",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "el-sombreron",
+    "name": "El Sombrerón",
+    "aliases": [
+      { "name": "El Sombrerón", "language": "Spanish", "region": "Guatemala", "meaning": "'the big-hatted one' — from 'sombrero' (hat) plus the augmentative suffix '-ón'" }
+    ],
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Bogeyman / trickster spirit",
+    "tags": [
+      "guatemala",
+      "mexico",
+      "latin-american-folklore",
+      "bogeyman",
+      "hair-braiding",
+      "seduction",
+      "colonial-era",
+      "urban-legend"
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "A short, dark, wide-brimmed-hat-wearing bogeyman of Guatemalan (and wider Mexican and Central American) folklore who courts young women with long black hair, serenading them at night and braiding their hair — and the manes of horses and mules — while they sleep.",
+      "full": "El Sombrerón ('the big-hatted one') is a legendary figure from Guatemalan folklore, also known in Mexico and elsewhere in Central America. He is described as a short man dressed entirely in black, wearing a wide-brimmed black sombrero, who is drawn to young women with long black hair. In the legend he serenades his chosen target at night, ties bells to the tails of mules or horses to announce his presence, and braids the hair of the woman and the manes of animals into intricate plaits while the household sleeps. Prolonged attention from El Sombrerón is said to leave the victim obsessed, sleepless, and wasting away. The legend is particularly associated with Guatemala City's older neighborhoods, including La Recolección and Parroquia Vieja, and forms part of the broader Guatemalan folkloric canon alongside figures such as La Llorona and La Siguanaba."
+    },
+    "etymology": {
+      "origin": "Spanish 'sombrero' ('hat') plus the augmentative suffix '-ón', yielding 'big hat' or 'the one with the big hat'.",
+      "meaning": "'The big-hatted one' — a name describing the figure's most distinctive feature, his oversized black sombrero."
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "ENTITY_SPIRIT",
+      "type": "Bogeyman",
+      "subtype": "Courting/trickster spirit",
+      "variant": "Guatemalan (also attested in Mexico and other parts of Central America)"
+    },
+    "related_phenomena": [
+      { "id": "la-llorona", "name": "La Llorona", "relationship": "related", "description": "Guatemalan/Latin American legendary ghost-woman figure, frequently grouped with El Sombrerón in the same folkloric canon" },
+      { "id": "siguanaba", "name": "La Siguanaba", "relationship": "related", "description": "Guatemalan shapeshifting spirit-woman, part of the same regional legend cycle" },
+      { "id": "el-cadejo", "name": "El Cadejo", "relationship": "related", "description": "Guatemalan spectral-dog entity, part of the same regional legend cycle" }
+    ]
+  },
+
+  "characteristics": {
+    "physical": {
+      "coloration": ["black"],
+      "features": [
+        { "feature": "Wide-brimmed black sombrero", "description": "The figure's defining feature and namesake, worn at all times", "frequency": "always" },
+        { "feature": "Short stature", "description": "Consistently described as a short man", "frequency": "always" },
+        { "feature": "All-black clothing", "description": "Dressed head to toe in black", "frequency": "common" }
+      ],
+      "morphology": "Human-like in form; distinguished from an ordinary man chiefly by the oversized black sombrero and nocturnal, supernatural behavior."
+    },
+    "abilities": [
+      { "ability": "Hair braiding", "description": "Braids the hair of his chosen target and the manes/tails of horses and mules while they sleep", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Serenading", "description": "Sings and plays at night outside the home of the young woman he pursues", "frequency": "common", "evidence_level": "folklore" }
+    ],
+    "behavior": {
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "solitary",
+      "habitat_preference": ["residential streets", "stables", "older urban neighborhoods"],
+      "diet": "not_applicable",
+      "patterns": [
+        "Targets young women with long black hair",
+        "Ties bells to the tails of horses or mules to announce his presence",
+        "Returns night after night, said to leave victims sleepless and wasting away"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Guatemala, particularly Guatemala City's older neighborhoods; also attested in Mexico and elsewhere in Central America.",
+      "continents": ["North America", "Central America"],
+      "countries": ["Guatemala", "Mexico"],
+      "regions": ["Guatemala City"]
+    },
+    "hotspots": [
+      {
+        "name": "La Recolección, Guatemala City",
+        "location": {
+          "description": "La Recolección neighborhood, Guatemala City",
+          "country": "Guatemala",
+          "region": "Guatemala City"
+        },
+        "peak_period": "Colonial period through the present, as ongoing oral tradition",
+        "notes": "One of the historic Guatemala City neighborhoods most closely associated with the legend."
+      },
+      {
+        "name": "Parroquia Vieja, Guatemala City",
+        "location": {
+          "description": "Parroquia Vieja neighborhood, Guatemala City",
+          "country": "Guatemala",
+          "region": "Guatemala City"
+        },
+        "peak_period": "Colonial period through the present, as ongoing oral tradition",
+        "notes": "Another historic Guatemala City neighborhood closely associated with the legend."
+      }
+    ],
+    "temporal": {
+      "first_recorded": {
+        "date": "unknown",
+        "circa": true,
+        "source": "Oral tradition predates written record; earliest known literary treatment is Miguel Ángel Asturias's 'Leyendas de Guatemala' (1930)"
+      },
+      "peak_activity_periods": [],
+      "seasonal_patterns": "not documented"
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Guatemalan oral folk tradition, part of a wider Central American body of cautionary bogeyman/courting-spirit legends.",
+      "earliest_accounts": "Oral tradition of unrecorded age, first given literary form in Miguel Ángel Asturias's 'Leyendas de Guatemala' (1930).",
+      "folklore_connections": "Part of the same Guatemalan legend cycle as La Llorona, La Siguanaba, and El Cadejo."
+    },
+    "timeline": [
+      { "date": "1930-01-01", "event": "Miguel Ángel Asturias publishes 'Leyendas de Guatemala', which includes a literary treatment of El Sombrerón", "significance": "Earliest known literary record of the legend", "source": "Miguel Ángel Asturias, Leyendas de Guatemala (Ediciones Oriente, 1930)" },
+      { "date": "1950-01-01", "event": "Release of the Guatemalan film adaptation of the legend, co-directed by Guillermo Andreu Corzo and Eduardo Fleischman", "significance": "Considered among the first fully Guatemalan-produced films", "source": "1950 Guatemalan film, co-dir. Guillermo Andreu Corzo and Eduardo Fleischman" }
+    ],
+    "modern_era": "El Sombrerón remains part of the actively-told Guatemalan folk canon, recounted alongside La Llorona and La Siguanaba as a cautionary tale."
+  },
+
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0,
+      "date_range": { "earliest": "n/a", "latest": "n/a" }
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": [],
+    "documentary": [
+      {
+        "id": "el-sombreron-evidence-asturias-1930",
+        "type": "literary reference",
+        "name": "Miguel Ángel Asturias — 'Leyendas de Guatemala' (1930)",
+        "date": "1930",
+        "description": "Earliest known literary treatment of the El Sombrerón legend.",
+        "status": "verified",
+        "source": "Asturias, M. A. (1930), Leyendas de Guatemala, Ediciones Oriente"
+      }
+    ]
+  },
+
+  "theories": {
+    "paranormal": [
+      {
+        "name": "Genuine folkloric entity",
+        "description": "Within Guatemalan oral tradition, El Sombrerón is treated as a real supernatural figure that courts and torments its chosen victims.",
+        "proponents": ["Traditional Guatemalan folk culture"],
+        "evidence_cited": ["Continuous oral tradition across Guatemala City neighborhoods"]
+      }
+    ],
+    "scientific": [],
+    "skeptical": [
+      {
+        "name": "Cautionary folklore for courtship and household behavior",
+        "description": "The legend is commonly read as a cautionary tale warning young women against strange suitors and irregular nighttime behavior, with the braided hair and disturbed animals as folk explanations for otherwise mundane occurrences.",
+        "proponents": ["Modern Central American folklore scholarship"],
+        "evidence_cited": ["Parallel courting-bogeyman traditions across Latin America"]
+      }
+    ]
+  },
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Guatemalan urban bogeyman tradition",
+        "Part of the shared Guatemalan legend cycle with La Llorona, La Siguanaba, and El Cadejo"
+      ],
+      "stories": [
+        "Tales of El Sombrerón serenading a young woman with long black hair and braiding her hair while she sleeps",
+        "Tales of El Sombrerón braiding the manes and tails of horses and mules and tying bells to them"
+      ],
+      "beliefs": "Young women with long black hair should be cautious of unfamiliar nighttime suitors and unexplained serenades."
+    },
+    "popular_culture": {
+      "literature": [
+        "Miguel Ángel Asturias — Leyendas de Guatemala (1930)"
+      ],
+      "film_tv": [
+        "1950 Guatemalan film adaptation, co-directed by Guillermo Andreu Corzo and Eduardo Fleischman"
+      ],
+      "games": [],
+      "other": []
+    }
+  },
+
+  "research": {
+    "researchers": [
+      { "name": "Miguel Ángel Asturias", "affiliation": "Author and Nobel laureate", "contribution": "First literary treatment of the El Sombrerón legend in Leyendas de Guatemala", "period": "1930" }
+    ],
+    "organizations": [],
+    "ongoing_studies": "not documented"
+  },
+
+  "sources": [
+    { "id": "wikipedia-el-sombreron", "type": "website", "title": "El Sombrerón", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/El_Sombrer%C3%B3n", "accessed": "2026-08-28" },
+    { "id": "asturias-1930", "type": "book", "title": "Leyendas de Guatemala", "authors": ["Miguel Ángel Asturias"], "publication": "Ediciones Oriente", "date": "1930" }
+  ]
+}
